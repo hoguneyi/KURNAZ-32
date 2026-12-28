@@ -1,0 +1,36 @@
+Hadamard004 CHAOS (32 x 1 MiB) - NIST SP 800-90B IID & NON-IID REPORT
+================================================================================================
+UTC: 2026-12-23T07:43:42+00:00 | File: Hadamard004_chaos.bin (33,554,432 bytes) | Chunks: 32 x 1 MiB
+
+[NON-IID MIN-ENTROPY ESTIMATORS (8-bit) - ACROSS 1 MiB CHUNKS]
+------------------------------------------------------------------------------------------------
+  MCV          : Min=7.858367, Max=7.895628, Mean+/-SE=7.879700 +/- 0.001635
+  t-Tuple      : Min=7.311698, Max=7.887632, Mean+/-SE=7.409443 +/- 0.027843
+  LRS          : Min=7.550441, Max=7.945098, Mean+/-SE=7.879368 +/- 0.017418
+  MultiMCW     : Min=6.655535, Max=7.988005, Mean+/-SE=7.906109 +/- 0.040486
+  Lag          : Min=6.655556, Max=7.992374, Mean+/-SE=7.830604 +/- 0.067972
+  MultiMMC     : Min=6.655556, Max=7.977436, Mean+/-SE=7.823954 +/- 0.067582
+  LZ78Y        : Min=6.655551, Max=7.977769, Mean+/-SE=7.823978 +/- 0.067584
+------------------------------------------------------------------------------------------------
+  MIN-ENTROPY  : Min=6.655535, Max=7.885641, Mean+/-SE=7.283000 +/- 0.053680
+
+[IID TESTS (PASS / TOTAL CHUNKS)]
+------------------------------------------------------------------------------------------------
+  Excursion Test Statistic               : 32/32
+  Number of Directional Runs             : 32/32
+  Length of Directional Runs             : 32/32
+  Number of Increases and Decreases      : 32/32
+  Number of Runs Based on the Median     : 32/32
+  Length of Runs Based on Median         : 32/32
+  Average Collision Test Statistic       : 32/32
+  Maximum Collision Test Statistic       : 32/32
+  Periodicity Test p=(1,2,8,16,32)       : 32/32
+  Covariance Test p=(1,2,8,16,32)        : 32/32
+  Compression Test Statistic             : 32/32
+  Independence of Variables              : 32/32
+  Goodness-of-Fit                        : 32/32
+  LRS Test                               : 32/32
+
+[FAILED IID CHUNKS]
+------------------------------------------------------------------------------------------------
+  None (all chunks passed).

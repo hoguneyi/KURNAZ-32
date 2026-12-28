@@ -1,0 +1,24 @@
+Benchmark002 Metadata
+====================================================================================
+Start: 2026-12-22T15:04:07 | Backend: ibm_fez (ibm_fez) | CalTS: 2026-12-22 13:59:48+03:00
+Counts: {'00': 4084734, '01': 215229, '10': 169322, '11': 3919323} | Dis=0.045842 | ZZ=0.908316
+SP 800-90B: NIST-SP800-90B (/Users/hog/Desktop/NIST/SP800-90B_EntropyAssessment/cpp/ea_non_iid) | Best=LRS | H_max=1.053570 (H_max/8=0.131696)
+Health: 0.131696 (MODERATE) | Emp_Err=0.045842 | Calib_Est=0.048447
+Estimators: {'MCV': 0.542387, 't-Tuple': 0.527923, 'LRS': 1.05357, 'MultiMCW': 0.542389, 'Lag': 0.722654, 'MultiMMC': 0.542833, 'LZ78Y': 0.546606}
+Raw SHA256: bb122f7332fc45fe2313ca598d28e336ec8fdb5cae684160b61053df3157718e | Exec: 465.2149s | Wall: 516.3629s
+  Ctrl   0 [Q0] -> T1=52.37us, T2=50.20us, RO(Err=2.0752e-02, Dur=1660.00ns), SX(Err=1.9628e-03, Dur=24.00ns)
+  Tgt    1 [Q1] -> T1=203.96us, T2=224.06us, RO(Err=1.4404e-02, Dur=1660.00ns), SX(Err=3.9863e-04, Dur=24.00ns)
+  Ctrl 140 [Q140] -> T1=126.89us, T2=205.92us, RO(Err=1.1108e-02, Dur=1660.00ns), SX(Err=2.0839e-03, Dur=24.00ns)
+  Tgt  141 [Q141] -> T1=140.82us, T2=44.95us, RO(Err=1.5625e-02, Dur=1660.00ns), SX(Err=1.4208e-04, Dur=24.00ns)
+  Ctrl   4 [Q4] -> T1=159.46us, T2=133.59us, RO(Err=4.6387e-03, Dur=1660.00ns), SX(Err=2.2646e-04, Dur=24.00ns)
+  Tgt    5 [Q5] -> T1=206.85us, T2=167.50us, RO(Err=9.7778e-02, Dur=1660.00ns), SX(Err=3.6301e-04, Dur=24.00ns)
+  Ctrl   8 [Q8] -> T1=56.13us, T2=26.73us, RO(Err=6.7139e-03, Dur=1660.00ns), SX(Err=4.1495e-04, Dur=24.00ns)
+  Tgt    9 [Q9] -> T1=283.58us, T2=23.20us, RO(Err=5.4932e-03, Dur=1660.00ns), SX(Err=2.8396e-04, Dur=24.00ns)
+  Ctrl  12 [Q12] -> T1=60.17us, T2=76.74us, RO(Err=2.1484e-02, Dur=1660.00ns), SX(Err=4.5921e-04, Dur=24.00ns)
+  Tgt   13 [Q13] -> T1=168.15us, T2=124.64us, RO(Err=1.0010e-02, Dur=1660.00ns), SX(Err=2.3947e-04, Dur=24.00ns)
+  Ctrl  15 [Q15] -> T1=191.66us, T2=169.38us, RO(Err=1.5747e-02, Dur=1660.00ns), SX(Err=1.7599e-04, Dur=24.00ns)
+  Tgt   19 [Q19] -> T1=171.25us, T2=183.08us, RO(Err=2.9175e-02, Dur=1660.00ns), SX(Err=5.8795e-04, Dur=24.00ns)
+  Ctrl  20 [Q20] -> T1=180.47us, T2=225.85us, RO(Err=9.8877e-03, Dur=1660.00ns), SX(Err=3.8645e-04, Dur=24.00ns)
+  Tgt   21 [Q21] -> T1=141.24us, T2=140.78us, RO(Err=1.6235e-02, Dur=1660.00ns), SX(Err=3.0106e-04, Dur=24.00ns)
+  Ctrl  40 [Q40] -> T1=134.74us, T2=180.55us, RO(Err=1.2695e-02, Dur=1660.00ns), SX(Err=2.6779e-04, Dur=24.00ns)
+  Tgt   41 [Q41] -> T1=179.46us, T2=120.08us, RO(Err=6.2012e-02, Dur=1660.00ns), SX(Err=1.9191e-04, Dur=24.00ns)

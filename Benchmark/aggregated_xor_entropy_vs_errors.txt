@@ -1,0 +1,11 @@
+BENCHMARK XOR ENTROPY VS ERROR (4 ROUNDS)
+====================================================================================================
+UTC: 2026-12-26T11:21:48+00:00 | Backend: ibm_fez
+Round 001 -> Score=0.11337 (MODERATE) | H_max=0.90697 (H_max/8=0.11337) | Emp_Err=0.04709 | Calib_Err=0.04845
+  [MCV/8=0.06981 | t-Tuple/8=0.06975 | LRS/8=0.11337 | MultiMCW/8=0.06981 | Lag/8=0.07281 | MultiMMC/8=0.06987 | LZ78Y/8=0.07042]
+Round 002 -> Score=0.13170 (MODERATE) | H_max=1.05357 (H_max/8=0.13170) | Emp_Err=0.04584 | Calib_Err=0.04845
+  [MCV/8=0.06780 | t-Tuple/8=0.06599 | LRS/8=0.13170 | MultiMCW/8=0.06780 | Lag/8=0.09033 | MultiMMC/8=0.06785 | LZ78Y/8=0.06833]
+Round 003 -> Score=0.15044 (MODERATE) | H_max=1.20354 (H_max/8=0.15044) | Emp_Err=0.05555 | Calib_Err=0.04845
+  [MCV/8=0.08267 | t-Tuple/8=0.07702 | LRS/8=0.15044 | MultiMCW/8=0.08268 | Lag/8=0.11403 | MultiMMC/8=0.08274 | LZ78Y/8=0.08325]
+Round 004 -> Score=0.16899 (ELEVATED) | H_max=1.35196 (H_max/8=0.16899) | Emp_Err=0.06593 | Calib_Err=0.04845
+  [MCV/8=0.09989 | t-Tuple/8=0.08750 | LRS/8=0.16899 | MultiMCW/8=0.09990 | Lag/8=0.11403 | MultiMMC/8=0.09998 | LZ78Y/8=0.10054]

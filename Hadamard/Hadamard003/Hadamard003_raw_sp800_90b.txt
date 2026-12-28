@@ -1,0 +1,36 @@
+Hadamard003 RAW (1 MiB) - NIST SP 800-90B IID & NON-IID REPORT
+======================================================================================
+UTC: 2026-12-23T06:54:02+00:00 | File: Hadamard003_raw.bin (1,048,576 bytes)
+
+[NON-IID MIN-ENTROPY ESTIMATORS (8-bit)]
+--------------------------------------------------------------------------------------
+  MCV          : 7.633833  (H/8 = 0.954229)
+  t-Tuple      : 7.349074  (H/8 = 0.918634)
+  LRS          : 7.899068  (H/8 = 0.987383)
+  MultiMCW     : 7.868078  (H/8 = 0.983510)
+  Lag          : 7.964407  (H/8 = 0.995551)
+  MultiMMC     : 7.862928  (H/8 = 0.982866)
+  LZ78Y        : 7.863234  (H/8 = 0.982904)
+--------------------------------------------------------------------------------------
+  MIN-ENTROPY  : 7.349074  (H/8 = 0.918634)  [Lowest: t-Tuple]
+
+[IID TESTS (alpha = 0.001)]
+--------------------------------------------------------------------------------------
+  Excursion Test Statistic               : PASS
+  Number of Directional Runs             : PASS
+  Length of Directional Runs             : PASS
+  Number of Increases and Decreases      : PASS
+  Number of Runs Based on the Median     : PASS
+  Length of Runs Based on Median         : PASS
+  Average Collision Test Statistic       : PASS
+  Maximum Collision Test Statistic       : PASS
+  Periodicity Test p=(1,2,8,16,32)       : PASS
+  Covariance Test p=(1,2,8,16,32)        : PASS
+  Compression Test Statistic             : PASS
+  Independence of Variables              : PASS
+  Goodness-of-Fit                        : FAIL
+  LRS Test                               : PASS
+
+[FAILED IID TESTS]
+--------------------------------------------------------------------------------------
+  Hadamard003_raw.bin : Goodness-of-Fit

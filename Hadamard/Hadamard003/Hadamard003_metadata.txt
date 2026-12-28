@@ -1,0 +1,14 @@
+Hadamard003 Metadata
+====================================================================================
+Start: 2026-12-22T16:44:52 | Backend: ibm_fez (ibm_fez) | CalTS: 2026-12-22 16:19:05+03:00
+Shots: 1048576 | Depth: 8 | 1Q/2Q: 72/8
+P(1)=0.486509 | Bias=0.013491 | Z=-78.1463 | Raw chi2=6505.93 (p=0.0000, |r1|=0.001425) | Chaos chi2=261.92 (|r1|=0.000121)
+Raw SHA256: 08a8616c7f7b1f152983ae7481369e4ab65970c321884f2c7b7a3c5ccefd2a03 | Exec: 2111.7157s | Wall: 2163.7995s
+  Ctrl   0 [Q0] -> T1=47.61us, T2=45.25us, RO(Err=2.0752e-02, Dur=1660.00ns), SX(Err=1.9080e-03, Dur=24.00ns)
+  Ctrl 140 [Q140] -> T1=68.79us, T2=95.89us, RO(Err=1.1108e-02, Dur=1660.00ns), SX(Err=2.5034e-04, Dur=24.00ns)
+  Ctrl   4 [Q4] -> T1=131.26us, T2=45.59us, RO(Err=4.6387e-03, Dur=1660.00ns), SX(Err=3.1848e-04, Dur=24.00ns)
+  Ctrl   8 [Q8] -> T1=173.19us, T2=36.01us, RO(Err=6.7139e-03, Dur=1660.00ns), SX(Err=4.6945e-04, Dur=24.00ns)
+  Ctrl  12 [Q12] -> T1=67.88us, T2=73.88us, RO(Err=2.1484e-02, Dur=1660.00ns), SX(Err=4.4609e-04, Dur=24.00ns)
+  Ctrl  15 [Q15] -> T1=205.23us, T2=140.13us, RO(Err=1.5747e-02, Dur=1660.00ns), SX(Err=2.4915e-04, Dur=24.00ns)
+  Ctrl  20 [Q20] -> T1=21.45us, T2=29.08us, RO(Err=9.8877e-03, Dur=1660.00ns), SX(Err=3.9320e-04, Dur=24.00ns)
+  Ctrl  40 [Q40] -> T1=139.62us, T2=130.94us, RO(Err=1.2695e-02, Dur=1660.00ns), SX(Err=2.5123e-04, Dur=24.00ns)

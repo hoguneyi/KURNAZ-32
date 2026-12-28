@@ -1,0 +1,9 @@
+AGGREGATED HADAMARD METADATA (4 ROUNDS)
+====================================================================================
+UTC: 2026-12-26T11:21:48+00:00 | Backend: ibm_fez (ibm_fez, dt=4.0000 ns (4.0000e-09 s))
+P(1): Min=0.4865, Max=0.4875, Mean+/-SE=0.4871 +/- 0.0002 | Bias: Min=1.2550e-02, Max=1.3491e-02, Mean+/-SE=1.2893e-02 +/- 2.1705e-04
+Raw Chi2: Min=5876.4663, Max=6505.9268, Mean+/-SE=6085.5264 +/- 146.4416 | Chaos Chi2: Min=238.0741, Max=269.9115, Mean+/-SE=255.2744 +/- 6.8975
+  Hadamard001 | P(1)=0.48745 | Z=-72.70 | Raw_Chi2=5876.5 | Raw_SHA256=9d9dac79a7b5fee2f197f93477159a650424709d1c05ba185c5a96337adf8d1f
+  Hadamard002 | P(1)=0.48740 | Z=-72.96 | Raw_Chi2=5894.5 | Raw_SHA256=868dac4237ab1e01425cd9ec5302b18c070c05fc8b932061acb18d8926dc90c3
+  Hadamard003 | P(1)=0.48651 | Z=-78.15 | Raw_Chi2=6505.9 | Raw_SHA256=08a8616c7f7b1f152983ae7481369e4ab65970c321884f2c7b7a3c5ccefd2a03
+  Hadamard004 | P(1)=0.48707 | Z=-74.92 | Raw_Chi2=6065.2 | Raw_SHA256=33e7f580b91cfc39d20c44a319b7d7ad7bab92a69a2e50ad90e4995b36eeb97b

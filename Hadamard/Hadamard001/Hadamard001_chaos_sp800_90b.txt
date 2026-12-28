@@ -1,0 +1,38 @@
+Hadamard001 CHAOS (32 x 1 MiB) - NIST SP 800-90B IID & NON-IID REPORT
+================================================================================================
+UTC: 2026-12-23T07:08:01+00:00 | File: Hadamard001_chaos.bin (33,554,432 bytes) | Chunks: 32 x 1 MiB
+
+[NON-IID MIN-ENTROPY ESTIMATORS (8-bit) - ACROSS 1 MiB CHUNKS]
+------------------------------------------------------------------------------------------------
+  MCV          : Min=7.859995, Max=7.895628, Mean+/-SE=7.880120 +/- 0.001551
+  t-Tuple      : Min=7.311698, Max=7.895628, Mean+/-SE=7.481675 +/- 0.038196
+  LRS          : Min=7.550441, Max=7.945315, Mean+/-SE=7.852634 +/- 0.024382
+  MultiMCW     : Min=6.655535, Max=8.000000, Mean+/-SE=7.910610 +/- 0.040678
+  Lag          : Min=6.655556, Max=7.992016, Mean+/-SE=7.825254 +/- 0.067651
+  MultiMMC     : Min=6.655556, Max=7.990943, Mean+/-SE=7.904217 +/- 0.040416
+  LZ78Y        : Min=6.655551, Max=7.993067, Mean+/-SE=7.904251 +/- 0.040419
+------------------------------------------------------------------------------------------------
+  MIN-ENTROPY  : Min=6.655535, Max=7.895628, Mean+/-SE=7.346618 +/- 0.062578
+
+[IID TESTS (PASS / TOTAL CHUNKS)]
+------------------------------------------------------------------------------------------------
+  Excursion Test Statistic               : 32/32
+  Number of Directional Runs             : 32/32
+  Length of Directional Runs             : 32/32
+  Number of Increases and Decreases      : 32/32
+  Number of Runs Based on the Median     : 31/32
+  Length of Runs Based on Median         : 32/32
+  Average Collision Test Statistic       : 32/32
+  Maximum Collision Test Statistic       : 31/32
+  Periodicity Test p=(1,2,8,16,32)       : 32/32
+  Covariance Test p=(1,2,8,16,32)        : 32/32
+  Compression Test Statistic             : 32/32
+  Independence of Variables              : 31/32
+  Goodness-of-Fit                        : 32/32
+  LRS Test                               : 32/32
+
+[FAILED IID CHUNKS]
+------------------------------------------------------------------------------------------------
+  Hadamard001_Chaos_Chunk16.bin : Maximum Collision Test Statistic
+  Hadamard001_Chaos_Chunk26.bin : Number of Runs Based on the Median
+  Hadamard001_Chaos_Chunk28.bin : Independence of Variables
